@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29 07:18:27",
+  "updated_at": "2026-11-29 07:18:53",
   "epoch_cutoff": "2026-11-05 17:01:00",
-  "real_usdt": 115847.76,
-  "free_usdt": 69379.25,
-  "used_usdt": 46468.51,
+  "real_usdt": 115861.65,
+  "free_usdt": 69396.62,
+  "used_usdt": 46465.03,
   "allocations": {
-    "normal_80_usdt": 92678.21,
-    "hedge_10_usdt": 11584.78,
-    "sniper_10_usdt": 11584.78
+    "normal_80_usdt": 92689.32,
+    "hedge_10_usdt": 11586.17,
+    "sniper_10_usdt": 11586.17
   },
   "performance_stats": {
     "epoch_start": "2026-11-05 17:01:16",
@@ -18,7 +18,7 @@
     "gross_profit_usdt": 62727.73,
     "gross_loss_usdt": 65355.08,
     "total_fees_usdt": 6970.97,
-    "implied_initial_capital": 118829.72,
+    "implied_initial_capital": 118829.75,
     "profit_factor": 0.96,
     "total_settled_count": 100,
     "win_count": 50,
@@ -710,8 +710,8 @@
     "BTC/USDT:USDT_SHORT": 0,
     "SOL/USDT:USDT_SHORT": 0
   },
-  "total_unrealized_pnl": -354.61,
-  "total_crypto_roi_pct": -0.31,
+  "total_unrealized_pnl": -340.75,
+  "total_crypto_roi_pct": -0.29,
   "active_positions": [
     {
       "symbol": "SOL/USDT:USDT",
@@ -719,11 +719,11 @@
       "contracts": 1311.0,
       "leverage": "4x",
       "entry_price": 70.58,
-      "mark_price": 70.64,
-      "margin_usdt": 23152.26,
-      "notional_usdt": 92533.1,
-      "unrealized_pnl": -78.66,
-      "roi_pct": -0.34,
+      "mark_price": 70.63,
+      "margin_usdt": 23148.98,
+      "notional_usdt": 92520.0,
+      "unrealized_pnl": -65.55,
+      "roi_pct": -0.28,
       "tp_pct": 2.25,
       "sl_pct": 1.25,
       "tp_trigger_px": 68.99,
@@ -738,10 +738,10 @@
       "contracts": 157.0,
       "leverage": "4x",
       "entry_price": 59228.66,
-      "mark_price": 59404.43,
-      "margin_usdt": 23316.24,
-      "notional_usdt": 93188.48,
-      "unrealized_pnl": -275.95,
+      "mark_price": 59403.95,
+      "margin_usdt": 23316.05,
+      "notional_usdt": 93187.72,
+      "unrealized_pnl": -275.2,
       "roi_pct": -1.18,
       "tp_pct": 2.25,
       "sl_pct": 1.25,
@@ -795,7 +795,7 @@
       "max_safe_leverage": 4
     },
     "ETH/USDT:USDT": {
-      "last_price": 1647.32,
+      "last_price": 1647.33,
       "change_24h_pct": -0.61,
       "bar_15m_change_pct": 0.04,
       "vol_spike_ratio": 0.01,
@@ -808,14 +808,14 @@
       "ma60_1h": 1680.5,
       "ma20_dist_pct": 0.14,
       "wick_signal": "NONE",
-      "rsi_14": 51.3,
+      "rsi_14": 51.4,
       "bb_upper": 1649.56,
       "bb_lower": 1640.56,
-      "bb_pos_pct": 75.1,
+      "bb_pos_pct": 75.2,
       "bb_width_pct": 0.55,
       "resistance_12h": 1659.29,
       "support_12h": 1630.0,
-      "range_pos_pct": 59.1,
+      "range_pos_pct": 59.2,
       "upside_room_pct": 0.73,
       "downside_room_pct": 1.05,
       "macro_structure_1h": "TRUE_BEAR_TREND",
@@ -886,29 +886,29 @@
     "ASEAN+3 agrees on initiative to explore crypto payments cooperation"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "07:18:27",
+    "updated_at": "07:18:53",
     "confidence": 94,
     "summary": "[高波動新聞警戒(trump)] v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(trump)）。",
     "half_a_orders": [
       {
-        "symbol": "SOL/USDT:USDT",
+        "symbol": "ETH/USDT:USDT",
         "action": "BUY",
         "weight": 1.5,
         "leverage": 4,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.32x, +0.11%)，順勢追擊大波段！"
+        "reason": "【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.01x, +0.04%)，順勢追擊大波段！"
       }
     ],
     "half_b_orders": [
       {
-        "symbol": "SOL/USDT:USDT",
+        "symbol": "ETH/USDT:USDT",
         "action": "BUY",
         "weight": 1.2,
         "leverage": 4,
         "tp_pct": 2.48,
         "sl_pct": 1.25,
-        "reason": "【結構確認優選】【強勢動能突破順勢追擊】量能/連K動能強(0.32x, +0.11%)，順勢追擊大波段！"
+        "reason": "【結構確認優選】【強勢動能突破順勢追擊】量能/連K動能強(0.01x, +0.04%)，順勢追擊大波段！"
       }
     ]
   },
