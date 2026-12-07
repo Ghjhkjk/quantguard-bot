@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-07 08:54:58",
+  "updated_at": "2026-12-07 08:55:49",
   "epoch_cutoff": "2026-11-05 17:01:00",
-  "real_usdt": 93613.73,
-  "free_usdt": 60501.98,
-  "used_usdt": 33111.75,
+  "real_usdt": 93512.4,
+  "free_usdt": 60434.43,
+  "used_usdt": 33077.97,
   "allocations": {
-    "normal_80_usdt": 74890.98,
-    "hedge_10_usdt": 9361.37,
-    "sniper_10_usdt": 9361.37
+    "normal_80_usdt": 74809.92,
+    "hedge_10_usdt": 9351.24,
+    "sniper_10_usdt": 9351.24
   },
   "performance_stats": {
     "epoch_start": "2026-11-05 17:01:16",
@@ -18,7 +18,7 @@
     "gross_profit_usdt": 41174.52,
     "gross_loss_usdt": 52148.86,
     "total_fees_usdt": 5454.84,
-    "implied_initial_capital": 104330.3,
+    "implied_initial_capital": 104334.86,
     "profit_factor": 0.79,
     "total_settled_count": 100,
     "win_count": 49,
@@ -1017,8 +1017,8 @@
     "BTC/USDT:USDT_LONG": 0,
     "ETH/USDT:USDT_LONG": 0
   },
-  "total_unrealized_pnl": 257.77,
-  "total_crypto_roi_pct": 0.28,
+  "total_unrealized_pnl": 151.88,
+  "total_crypto_roi_pct": 0.16,
   "active_positions": [
     {
       "symbol": "ETH/USDT:USDT",
@@ -1026,11 +1026,11 @@
       "contracts": 291.0,
       "leverage": "3x",
       "entry_price": 1431.5,
-      "mark_price": 1435.59,
-      "margin_usdt": 13925.22,
-      "notional_usdt": 41738.49,
-      "unrealized_pnl": 118.99,
-      "roi_pct": 0.85,
+      "mark_price": 1434.4,
+      "margin_usdt": 13913.68,
+      "notional_usdt": 41703.89,
+      "unrealized_pnl": 84.36,
+      "roi_pct": 0.61,
       "tp_pct": 3.0,
       "sl_pct": 1.67,
       "tp_trigger_px": 1474.44,
@@ -1045,11 +1045,11 @@
       "contracts": 124.0,
       "leverage": "3x",
       "entry_price": 46311.08,
-      "mark_price": 46423.0,
-      "margin_usdt": 19188.17,
-      "notional_usdt": 57513.29,
-      "unrealized_pnl": 138.78,
-      "roi_pct": 0.72,
+      "mark_price": 46365.53,
+      "margin_usdt": 19164.42,
+      "notional_usdt": 57442.09,
+      "unrealized_pnl": 67.52,
+      "roi_pct": 0.35,
       "tp_pct": 3.0,
       "sl_pct": 1.67,
       "tp_trigger_px": 47700.41,
@@ -1062,7 +1062,7 @@
   "market_prices": {
     "BTC/USDT:USDT": {
       "last_price": 46592.33,
-      "change_24h_pct": 7.92,
+      "change_24h_pct": 7.76,
       "bar_15m_change_pct": 0.02,
       "vol_spike_ratio": 0.27,
       "funding_rate_pct": 0.01,
@@ -1103,10 +1103,10 @@
     },
     "ETH/USDT:USDT": {
       "last_price": 1439.67,
-      "change_24h_pct": 7.88,
+      "change_24h_pct": 7.75,
       "bar_15m_change_pct": 0.25,
       "vol_spike_ratio": 0.6,
-      "funding_rate_pct": 0.0011,
+      "funding_rate_pct": 0.0023,
       "open_interest": 3162841676.77,
       "ma5": 1434.38,
       "ma10": 1433.45,
@@ -1144,7 +1144,7 @@
     },
     "SOL/USDT:USDT": {
       "last_price": 61.28,
-      "change_24h_pct": 6.85,
+      "change_24h_pct": 6.63,
       "bar_15m_change_pct": 0.02,
       "vol_spike_ratio": 0.18,
       "funding_rate_pct": 0.01,
@@ -1193,7 +1193,7 @@
     "Here’s what happened in crypto today"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "08:54:58",
+    "updated_at": "08:55:49",
     "confidence": 94,
     "summary": "[高波動新聞警戒(sec,surge)] v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(sec,surge)）。",
     "half_a_orders": [
