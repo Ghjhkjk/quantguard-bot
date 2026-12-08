@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09 01:17:01",
+  "updated_at": "2026-12-09 01:17:37",
   "epoch_cutoff": "2026-11-05 17:01:00",
-  "real_usdt": 92263.32,
-  "free_usdt": 83142.0,
-  "used_usdt": 9121.32,
+  "real_usdt": 92259.11,
+  "free_usdt": 83136.39,
+  "used_usdt": 9122.72,
   "allocations": {
-    "normal_80_usdt": 73810.66,
-    "hedge_10_usdt": 9226.33,
-    "sniper_10_usdt": 9226.33
+    "normal_80_usdt": 73807.29,
+    "hedge_10_usdt": 9225.91,
+    "sniper_10_usdt": 9225.91
   },
   "performance_stats": {
     "epoch_start": "2026-11-05 17:01:16",
@@ -18,7 +18,7 @@
     "gross_profit_usdt": 38790.49,
     "gross_loss_usdt": 48688.11,
     "total_fees_usdt": 5407.21,
-    "implied_initial_capital": 101854.84,
+    "implied_initial_capital": 101853.8,
     "profit_factor": 0.8,
     "total_settled_count": 100,
     "win_count": 51,
@@ -747,7 +747,7 @@
       "4118271357920882691_1795243520684",
       "4154429816881950723_1796436654128",
       "4166035095104925699_1796709071868",
-      "4140072552490479617_1795940564792",
+      "4137775528181116931_1795945500606",
       "4155200209595019267_1796393911740",
       "4157404829729828865_1796424311574",
       "4154509113520959491_1796424418173",
@@ -833,7 +833,7 @@
       "4157404829729828865_1796482942446",
       "4154509113520959491_1796491349113",
       "4154509113520959491_1796552687588",
-      "4137775528181116931_1795945500606"
+      "4140072552490479617_1795940564792"
     ],
     "pattern_stats": {
       "SHORT_under_GENERAL_TREND_NEUTRAL": {
@@ -957,9 +957,9 @@
         "net_pnl": -240729.55
       },
       "SHORT_in_TREND_BREAKOUT_at_MID_ZONE": {
-        "wins": 265,
-        "losses": 187,
-        "net_pnl": 33806.31
+        "wins": 266,
+        "losses": 188,
+        "net_pnl": 33980.05
       },
       "SHORT_in_RANGE_MEAN_REVERSION_at_LOW_ZONE": {
         "wins": 212,
@@ -976,9 +976,9 @@
         "avg_loss": 0.0
       },
       "ETH/USDT:USDT_SHORT": {
-        "wins": 891,
-        "losses": 506,
-        "net_pnl": 252666.07,
+        "wins": 892,
+        "losses": 507,
+        "net_pnl": 252839.81,
         "avg_win": 0.0,
         "avg_loss": 0.0
       },
@@ -1057,7 +1057,7 @@
   "position_stage_map": {
     "BTC/USDT:USDT_SHORT": 1
   },
-  "total_unrealized_pnl": 306.11,
+  "total_unrealized_pnl": 302.94,
   "total_crypto_roi_pct": 0.33,
   "active_positions": [
     {
@@ -1066,11 +1066,11 @@
       "contracts": 59.0,
       "leverage": "3x",
       "entry_price": 46900.01,
-      "mark_price": 46381.18,
-      "margin_usdt": 9121.63,
-      "notional_usdt": 27340.27,
-      "unrealized_pnl": 306.11,
-      "roi_pct": 3.36,
+      "mark_price": 46386.54,
+      "margin_usdt": 9122.69,
+      "notional_usdt": 27343.43,
+      "unrealized_pnl": 302.94,
+      "roi_pct": 3.32,
       "tp_pct": 3.0,
       "sl_pct": 1.67,
       "tp_trigger_px": 45493.01,
@@ -1082,24 +1082,24 @@
   ],
   "market_prices": {
     "BTC/USDT:USDT": {
-      "last_price": 46379.8,
-      "change_24h_pct": -2.17,
-      "bar_15m_change_pct": -0.07,
-      "vol_spike_ratio": 0.08,
+      "last_price": 46379.0,
+      "change_24h_pct": -2.13,
+      "bar_15m_change_pct": -0.08,
+      "vol_spike_ratio": 0.09,
       "funding_rate_pct": 0.01,
-      "open_interest": 2143848604.55,
-      "ma5": 46385.91,
-      "ma10": 46476.3,
-      "ma20": 46957.74,
-      "ma20_1h": 47214.29,
-      "ma60_1h": 46827.14,
+      "open_interest": 2143858333.45,
+      "ma5": 46384.71,
+      "ma10": 46475.7,
+      "ma20": 46957.44,
+      "ma20_1h": 47213.99,
+      "ma60_1h": 46827.04,
       "ma20_dist_pct": -1.23,
       "wick_signal": "NONE",
-      "rsi_14": 18.7,
-      "bb_upper": 48036.46,
-      "bb_lower": 45879.01,
+      "rsi_14": 18.6,
+      "bb_upper": 48036.81,
+      "bb_lower": 45878.06,
       "bb_pos_pct": 23.2,
-      "bb_width_pct": 4.59,
+      "bb_width_pct": 4.6,
       "resistance_12h": 48142.86,
       "support_12h": 46181.82,
       "range_pos_pct": 10.1,
@@ -1123,29 +1123,29 @@
       "max_safe_leverage": 3
     },
     "ETH/USDT:USDT": {
-      "last_price": 1409.73,
-      "change_24h_pct": -3.06,
-      "bar_15m_change_pct": -0.07,
-      "vol_spike_ratio": 0.15,
-      "funding_rate_pct": 0.0083,
-      "open_interest": 3171657799.69,
-      "ma5": 1411.03,
-      "ma10": 1413.07,
-      "ma20": 1428.13,
-      "ma20_1h": 1437.58,
+      "last_price": 1409.45,
+      "change_24h_pct": -3.11,
+      "bar_15m_change_pct": -0.1,
+      "vol_spike_ratio": 0.17,
+      "funding_rate_pct": 0.0084,
+      "open_interest": 3171672608.49,
+      "ma5": 1410.93,
+      "ma10": 1413.02,
+      "ma20": 1428.1,
+      "ma20_1h": 1437.57,
       "ma60_1h": 1444.9,
-      "ma20_dist_pct": -1.29,
+      "ma20_dist_pct": -1.31,
       "wick_signal": "NONE",
-      "rsi_14": 18.3,
-      "bb_upper": 1461.77,
-      "bb_lower": 1394.48,
-      "bb_pos_pct": 22.7,
-      "bb_width_pct": 4.71,
+      "rsi_14": 18.1,
+      "bb_upper": 1461.8,
+      "bb_lower": 1394.4,
+      "bb_pos_pct": 22.3,
+      "bb_width_pct": 4.72,
       "resistance_12h": 1466.18,
       "support_12h": 1401.6,
-      "range_pos_pct": 12.6,
-      "upside_room_pct": 4.0,
-      "downside_room_pct": 0.58,
+      "range_pos_pct": 12.2,
+      "upside_room_pct": 4.02,
+      "downside_room_pct": 0.56,
       "macro_structure_1h": "TRUE_BEAR_TREND",
       "market_regime_type": "RANGE_MEAN_REVERSION",
       "entry_zone_bucket": "LOW_ZONE",
@@ -1165,11 +1165,11 @@
     },
     "SOL/USDT:USDT": {
       "last_price": 59.08,
-      "change_24h_pct": -1.96,
+      "change_24h_pct": -1.91,
       "bar_15m_change_pct": -0.19,
       "vol_spike_ratio": 0.17,
       "funding_rate_pct": 0.01,
-      "open_interest": 29929759.0,
+      "open_interest": 29929757.37,
       "ma5": 59.04,
       "ma10": 58.93,
       "ma20": 59.35,
@@ -1214,9 +1214,9 @@
     "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "01:17:01",
-    "confidence": 88,
-    "summary": "[高波動新聞警戒(sec,war)] BTC 1H處於回檔且RSI偏低，嚴格遵守大盤聯動總開關，等待結構反轉，務實落袋。",
+    "updated_at": "01:17:37",
+    "confidence": 92,
+    "summary": "[高波動新聞警戒(sec,war)] BTC結構為回撤且反轉未確認，禁多禁空。ETH與SOL維持偏空結構，但因BTC大盤未明確轉多，維持謹慎控管。",
     "half_a_orders": [
       {
         "symbol": "BTC/USDT:USDT",
@@ -1225,7 +1225,7 @@
         "leverage": 3,
         "tp_pct": 2.5,
         "sl_pct": 1.6,
-        "reason": "BTC 1H結構為BULL_MARKET_PULLBACK，未出現明確多頭反轉確認，維持持倉觀察。"
+        "reason": "BTC 1H處於回撤且反轉未確認，依鐵律保持觀望。"
       },
       {
         "symbol": "ETH/USDT:USDT",
@@ -1234,7 +1234,7 @@
         "leverage": 3,
         "tp_pct": 2.5,
         "sl_pct": 1.6,
-        "reason": "BTC偏多回檔，根據大盤聯動總開關嚴禁對ETH輸出SELL，維持HOLD。"
+        "reason": "BTC未確認偏多前，嚴格避免逆勢操作，暫時持倉觀望。"
       },
       {
         "symbol": "SOL/USDT:USDT",
@@ -1243,15 +1243,15 @@
         "leverage": 3,
         "tp_pct": 2.5,
         "sl_pct": 1.6,
-        "reason": "SOL處於MID_ZONE且缺乏結構反轉確認，依鐵律不盲目進場。"
+        "reason": "結構尚未完全反轉，防範假突破，維持持倉不動。"
       }
     ],
     "half_b_orders": []
   },
   "ai_last_decision": {
     "action": "今日已實現 $+362.11 | 本期累計 $-9,897.63 (盈虧比 0.8x)",
-    "confidence": 88,
-    "reason": "BTC 1H處於回檔且RSI偏低，嚴格遵守大盤聯動總開關，等待結構反轉，務實落袋。"
+    "confidence": 92,
+    "reason": "BTC結構為回撤且反轉未確認，禁多禁空。ETH與SOL維持偏空結構，但因BTC大盤未明確轉多，維持謹慎控管。"
   },
   "orders": [
     {
