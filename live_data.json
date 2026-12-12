@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12 21:27:15",
+  "updated_at": "2026-12-12 21:28:06",
   "epoch_cutoff": "2026-11-05 17:01:00",
-  "real_usdt": 88168.96,
-  "free_usdt": 74745.45,
-  "used_usdt": 13423.51,
+  "real_usdt": 88166.4,
+  "free_usdt": 74742.25,
+  "used_usdt": 13424.15,
   "allocations": {
-    "normal_80_usdt": 70535.17,
-    "hedge_10_usdt": 8816.9,
-    "sniper_10_usdt": 8816.9
+    "normal_80_usdt": 70533.12,
+    "hedge_10_usdt": 8816.64,
+    "sniper_10_usdt": 8816.64
   },
   "performance_stats": {
     "epoch_start": "2026-11-05 17:01:16",
@@ -1123,8 +1123,8 @@
   "position_stage_map": {
     "ETH/USDT:USDT_SHORT": 0
   },
-  "total_unrealized_pnl": -267.32,
-  "total_crypto_roi_pct": -0.3,
+  "total_unrealized_pnl": -269.88,
+  "total_crypto_roi_pct": -0.31,
   "active_positions": [
     {
       "symbol": "ETH/USDT:USDT",
@@ -1132,11 +1132,11 @@
       "contracts": 366.0,
       "leverage": "4x",
       "entry_price": 1459.75,
-      "mark_price": 1467.05,
-      "margin_usdt": 13423.51,
-      "notional_usdt": 53667.72,
-      "unrealized_pnl": -267.32,
-      "roi_pct": -1.99,
+      "mark_price": 1467.12,
+      "margin_usdt": 13424.15,
+      "notional_usdt": 53670.28,
+      "unrealized_pnl": -269.88,
+      "roi_pct": -2.01,
       "tp_pct": 2.25,
       "sl_pct": 1.25,
       "tp_trigger_px": 1426.91,
@@ -1148,29 +1148,29 @@
   ],
   "market_prices": {
     "BTC/USDT:USDT": {
-      "last_price": 47720.0,
-      "change_24h_pct": 2.14,
-      "bar_15m_change_pct": 0.02,
-      "vol_spike_ratio": 3.25,
+      "last_price": 47800.08,
+      "change_24h_pct": 2.32,
+      "bar_15m_change_pct": 0.19,
+      "vol_spike_ratio": 3.35,
       "funding_rate_pct": 0.0092,
-      "open_interest": 2144140157.57,
-      "ma5": 47693.11,
-      "ma10": 47691.75,
-      "ma20": 47651.23,
-      "ma20_1h": 47284.07,
-      "ma60_1h": 47339.16,
-      "ma20_dist_pct": 0.14,
+      "open_interest": 2144141204.75,
+      "ma5": 47709.13,
+      "ma10": 47699.75,
+      "ma20": 47655.23,
+      "ma20_1h": 47287.08,
+      "ma60_1h": 47340.16,
+      "ma20_dist_pct": 0.3,
       "wick_signal": "BEAR_PINBAR_REVERSAL",
-      "rsi_14": 57.9,
-      "bb_upper": 47784.03,
-      "bb_lower": 47518.43,
-      "bb_pos_pct": 75.9,
-      "bb_width_pct": 0.56,
+      "rsi_14": 63.0,
+      "bb_upper": 47800.35,
+      "bb_lower": 47510.12,
+      "bb_pos_pct": 99.9,
+      "bb_width_pct": 0.61,
       "resistance_12h": 48100.0,
       "support_12h": 47169.64,
-      "range_pos_pct": 59.2,
-      "upside_room_pct": 0.8,
-      "downside_room_pct": 1.15,
+      "range_pos_pct": 67.8,
+      "upside_room_pct": 0.63,
+      "downside_room_pct": 1.32,
       "macro_structure_1h": "BULL_MARKET_PULLBACK",
       "market_regime_type": "RANGE_MEAN_REVERSION",
       "entry_zone_bucket": "HIGH_ZONE",
@@ -1189,27 +1189,27 @@
       "max_safe_leverage": 4
     },
     "ETH/USDT:USDT": {
-      "last_price": 1467.05,
-      "change_24h_pct": 1.24,
+      "last_price": 1467.02,
+      "change_24h_pct": 1.18,
       "bar_15m_change_pct": 0.08,
-      "vol_spike_ratio": 2.18,
-      "funding_rate_pct": 0.0033,
-      "open_interest": 3183355121.1,
+      "vol_spike_ratio": 2.27,
+      "funding_rate_pct": 0.0034,
+      "open_interest": 3183332509.54,
       "ma5": 1465.02,
       "ma10": 1464.35,
       "ma20": 1463.21,
-      "ma20_1h": 1454.91,
+      "ma20_1h": 1454.92,
       "ma60_1h": 1457.29,
       "ma20_dist_pct": 0.26,
       "wick_signal": "BULL_PINBAR_REVERSAL",
-      "rsi_14": 65.1,
-      "bb_upper": 1466.99,
+      "rsi_14": 65.0,
+      "bb_upper": 1466.98,
       "bb_lower": 1459.43,
-      "bb_pos_pct": 100.8,
+      "bb_pos_pct": 100.5,
       "bb_width_pct": 0.52,
       "resistance_12h": 1476.15,
       "support_12h": 1450.0,
-      "range_pos_pct": 65.2,
+      "range_pos_pct": 65.1,
       "upside_room_pct": 0.62,
       "downside_room_pct": 1.16,
       "macro_structure_1h": "BULL_MARKET_PULLBACK",
@@ -1220,7 +1220,7 @@
       "bear_reversal_confirmed": false,
       "bull_reversal_confirmed": true,
       "tactical_signal": "BUY",
-      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(2.18x, +0.08%)，順勢追擊大波段！",
+      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(2.27x, +0.08%)，順勢追擊大波段！",
       "trend_1h": "BULLISH",
       "trend": "BULLISH",
       "atr_15m_pct": 0.53,
@@ -1231,11 +1231,11 @@
     },
     "SOL/USDT:USDT": {
       "last_price": 57.93,
-      "change_24h_pct": 0.98,
+      "change_24h_pct": 0.92,
       "bar_15m_change_pct": 0.1,
-      "vol_spike_ratio": 0.28,
+      "vol_spike_ratio": 0.31,
       "funding_rate_pct": 0.01,
-      "open_interest": 29499014.49,
+      "open_interest": 29499032.47,
       "ma5": 57.9,
       "ma10": 57.95,
       "ma20": 57.88,
@@ -1280,27 +1280,27 @@
     "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "21:27:15",
-    "confidence": 88,
-    "summary": "[高波動新聞警戒(war)] BTC大盤1H呈回調結構，當前持有的ETH空倉與大盤聯動及鐵律衝突，且BTC/ETH多頭結構確認，果斷平倉並順勢調整。",
+    "updated_at": "21:28:06",
+    "confidence": 75,
+    "summary": "[高波動新聞警戒(war)] BTC 1H處於回調結構，當前持倉ETH空單需順應大盤與防軋空限制，進行動態評估與風險管理。",
     "half_a_orders": [
       {
         "symbol": "BTC/USDT:USDT",
-        "action": "BUY",
+        "action": "HOLD",
         "weight": 1.5,
         "leverage": 3,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【BTC聯動與結構判斷】BTC 1H為BULL_MARKET_PULLBACK，bull_reversal_confirmed為true，符合鐵律順勢做多。"
+        "reason": "【BTC聯動與結構判斷】BTC 1H 結構為 BULL_MARKET_PULLBACK，防軋空與抗跌機制生效，維持觀望。"
       },
       {
         "symbol": "ETH/USDT:USDT",
-        "action": "BUY",
+        "action": "HOLD",
         "weight": 1.5,
         "leverage": 3,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【BTC聯動與結構判斷】BTC偏多且anti_squeeze_block_short為true，解除原空單並順勢轉為多單追擊。"
+        "reason": "【持倉管理】現持倉SHORT，受BTC大盤結構與防軋空限制，暫時保持現狀等待進一步反轉訊號。"
       },
       {
         "symbol": "SOL/USDT:USDT",
@@ -1309,15 +1309,15 @@
         "leverage": 3,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【等待結構確認】SOL未出現明確反轉確認訊號，依鐵律維持觀望。"
+        "reason": "【結構確認】尚未出現明確結構反轉訊號，依鐵律維持 HOLD。"
       }
     ],
     "half_b_orders": []
   },
   "ai_last_decision": {
     "action": "今日已實現 $-4,270.38 | 本期累計 $-18,196.25 (盈虧比 0.64x)",
-    "confidence": 88,
-    "reason": "BTC大盤1H呈回調結構，當前持有的ETH空倉與大盤聯動及鐵律衝突，且BTC/ETH多頭結構確認，果斷平倉並順勢調整。"
+    "confidence": 75,
+    "reason": "BTC 1H處於回調結構，當前持倉ETH空單需順應大盤與防軋空限制，進行動態評估與風險管理。"
   },
   "orders": [
     {
