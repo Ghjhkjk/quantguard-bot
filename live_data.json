@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 23:45:19",
+  "updated_at": "2026-12-17 23:45:45",
   "epoch_cutoff": "2026-11-05 17:01:00",
   "real_usdt": 82142.13,
   "free_usdt": 69776.52,
@@ -1074,14 +1074,14 @@
         "net_pnl": -138674.65
       },
       "LONG_in_TREND_BREAKOUT_at_HIGH_ZONE": {
-        "wins": 204,
+        "wins": 205,
         "losses": 245,
-        "net_pnl": -110182.74
+        "net_pnl": -108922.43
       },
       "SHORT_in_TREND_BREAKOUT_at_HIGH_ZONE": {
-        "wins": 958,
-        "losses": 580,
-        "net_pnl": 495580.99
+        "wins": 960,
+        "losses": 583,
+        "net_pnl": 494519.29
       },
       "LONG_in_TREND_BREAKOUT_at_MID_ZONE": {
         "wins": 114,
@@ -1106,9 +1106,9 @@
     },
     "symbol_direction_stats": {
       "BTC/USDT:USDT_SHORT": {
-        "wins": 887,
-        "losses": 885,
-        "net_pnl": -107107.28,
+        "wins": 889,
+        "losses": 888,
+        "net_pnl": -108168.98,
         "avg_win": 0.0,
         "avg_loss": 0.0
       },
@@ -1120,9 +1120,9 @@
         "avg_loss": 0.0
       },
       "BTC/USDT:USDT_LONG": {
-        "wins": 322,
+        "wins": 323,
         "losses": 319,
-        "net_pnl": -22296.89,
+        "net_pnl": -21036.58,
         "avg_win": 0.0,
         "avg_loss": 0.0
       },
@@ -1205,7 +1205,7 @@
       "entry_price": 57.14,
       "mark_price": 57.16,
       "margin_usdt": 12365.61,
-      "notional_usdt": 37055.66,
+      "notional_usdt": 37055.29,
       "unrealized_pnl": 10.68,
       "roi_pct": 0.09,
       "tp_pct": 3.0,
@@ -1219,38 +1219,38 @@
   ],
   "market_prices": {
     "BTC/USDT:USDT": {
-      "last_price": 45512.3,
-      "change_24h_pct": 6.2,
-      "bar_15m_change_pct": 0.0,
-      "vol_spike_ratio": 0.0,
+      "last_price": 45444.81,
+      "change_24h_pct": 6.04,
+      "bar_15m_change_pct": -0.18,
+      "vol_spike_ratio": 0.02,
       "funding_rate_pct": 0.0096,
       "open_interest": 2149552799.53,
-      "ma5": 45608.32,
-      "ma10": 45497.38,
-      "ma20": 45582.68,
-      "ma20_1h": 44942.11,
-      "ma60_1h": 44639.89,
-      "ma20_dist_pct": -0.15,
+      "ma5": 45591.14,
+      "ma10": 45488.8,
+      "ma20": 45578.38,
+      "ma20_1h": 44938.17,
+      "ma60_1h": 44638.57,
+      "ma20_dist_pct": -0.29,
       "wick_signal": "BULL_PINBAR_REVERSAL",
-      "rsi_14": 43.9,
-      "bb_upper": 45925.45,
-      "bb_lower": 45239.9,
-      "bb_pos_pct": 39.7,
-      "bb_width_pct": 1.5,
+      "rsi_14": 42.2,
+      "bb_upper": 45926.34,
+      "bb_lower": 45230.43,
+      "bb_pos_pct": 30.8,
+      "bb_width_pct": 1.53,
       "resistance_12h": 46463.83,
       "support_12h": 44580.2,
-      "range_pos_pct": 49.5,
-      "upside_room_pct": 2.09,
-      "downside_room_pct": 2.05,
+      "range_pos_pct": 45.9,
+      "upside_room_pct": 2.24,
+      "downside_room_pct": 1.9,
       "macro_structure_1h": "TRUE_BULL_TREND",
       "market_regime_type": "RANGE_MEAN_REVERSION",
-      "entry_zone_bucket": "MID_ZONE",
+      "entry_zone_bucket": "LOW_ZONE",
       "anti_squeeze_block_short": true,
       "anti_knife_block_long": false,
       "bear_reversal_confirmed": false,
-      "bull_reversal_confirmed": true,
-      "tactical_signal": "BUY",
-      "tactical_desc": "【震盪盤結構止跌做多】支撐區(BB:39.7%)且確認站回短均止跌，向上空間 2.09% > 向下 2.05%！",
+      "bull_reversal_confirmed": false,
+      "tactical_signal": "HOLD",
+      "tactical_desc": "【等待結構確認】尚未出現明確 MA5/MA10 結構反轉訊號，不盲目進場。",
       "trend_1h": "BULLISH",
       "trend": "BULLISH",
       "atr_15m_pct": 0.85,
@@ -1260,29 +1260,29 @@
       "max_safe_leverage": 3
     },
     "ETH/USDT:USDT": {
-      "last_price": 1463.73,
-      "change_24h_pct": 10.96,
-      "bar_15m_change_pct": -0.05,
-      "vol_spike_ratio": 0.0,
+      "last_price": 1462.88,
+      "change_24h_pct": 10.9,
+      "bar_15m_change_pct": -0.11,
+      "vol_spike_ratio": 0.03,
       "funding_rate_pct": 0.01,
       "open_interest": 3208177639.98,
-      "ma5": 1468.89,
-      "ma10": 1456.15,
-      "ma20": 1446.62,
-      "ma20_1h": 1403.77,
-      "ma60_1h": 1386.6,
-      "ma20_dist_pct": 1.18,
+      "ma5": 1468.72,
+      "ma10": 1456.07,
+      "ma20": 1446.58,
+      "ma20_1h": 1403.73,
+      "ma60_1h": 1386.58,
+      "ma20_dist_pct": 1.13,
       "wick_signal": "BULL_PINBAR_REVERSAL",
-      "rsi_14": 62.9,
-      "bb_upper": 1474.62,
-      "bb_lower": 1418.63,
-      "bb_pos_pct": 80.6,
-      "bb_width_pct": 3.87,
+      "rsi_14": 62.3,
+      "bb_upper": 1474.47,
+      "bb_lower": 1418.69,
+      "bb_pos_pct": 79.2,
+      "bb_width_pct": 3.86,
       "resistance_12h": 1499.33,
       "support_12h": 1392.25,
-      "range_pos_pct": 66.8,
-      "upside_room_pct": 2.43,
-      "downside_room_pct": 4.88,
+      "range_pos_pct": 66.0,
+      "upside_room_pct": 2.49,
+      "downside_room_pct": 4.83,
       "macro_structure_1h": "TRUE_BULL_TREND",
       "market_regime_type": "RANGE_MEAN_REVERSION",
       "entry_zone_bucket": "HIGH_ZONE",
@@ -1295,7 +1295,7 @@
       "trend_1h": "BULLISH",
       "trend": "BULLISH",
       "atr_15m_pct": 0.83,
-      "recent_swing_pct": 4.48,
+      "recent_swing_pct": 4.49,
       "anchored_tp_pct": 3.0,
       "anchored_sl_pct": 1.67,
       "max_safe_leverage": 3
@@ -1351,31 +1351,11 @@
     "Crypto ETFs face uncertain 2027 recovery after billions in US outflows"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "23:45:19",
+    "updated_at": "23:45:45",
     "confidence": 94,
     "summary": "[高波動新聞警戒(sec,etf)] v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(sec,etf)）。",
-    "half_a_orders": [
-      {
-        "symbol": "BTC/USDT:USDT",
-        "action": "BUY",
-        "weight": 1.5,
-        "leverage": 3,
-        "tp_pct": 3.0,
-        "sl_pct": 1.67,
-        "reason": "【RANGE_MEAN_REVERSION】【震盪盤結構止跌做多】支撐區(BB:39.7%)且確認站回短均止跌，向上空間 2.09% > 向下 2.05%！"
-      }
-    ],
-    "half_b_orders": [
-      {
-        "symbol": "BTC/USDT:USDT",
-        "action": "BUY",
-        "weight": 1.2,
-        "leverage": 3,
-        "tp_pct": 3.3,
-        "sl_pct": 1.67,
-        "reason": "【結構確認優選】【震盪盤結構止跌做多】支撐區(BB:39.7%)且確認站回短均止跌，向上空間 2.09% > 向下 2.05%！"
-      }
-    ]
+    "half_a_orders": [],
+    "half_b_orders": []
   },
   "ai_last_decision": {
     "action": "今日已實現 $-4,671.47 | 本期累計 $-11,111.09 (盈虧比 0.74x)",
