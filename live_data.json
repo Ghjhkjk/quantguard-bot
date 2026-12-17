@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17 13:55:56",
+  "updated_at": "2026-12-17 13:56:47",
   "epoch_cutoff": "2026-11-05 17:01:00",
-  "real_usdt": 82191.77,
-  "free_usdt": 57487.54,
-  "used_usdt": 24704.23,
+  "real_usdt": 82185.39,
+  "free_usdt": 57484.17,
+  "used_usdt": 24701.22,
   "allocations": {
-    "normal_80_usdt": 65753.42,
-    "hedge_10_usdt": 8219.18,
-    "sniper_10_usdt": 8219.18
+    "normal_80_usdt": 65748.31,
+    "hedge_10_usdt": 8218.54,
+    "sniper_10_usdt": 8218.54
   },
   "performance_stats": {
     "epoch_start": "2026-11-05 17:01:16",
@@ -18,7 +18,7 @@
     "gross_profit_usdt": 31365.65,
     "gross_loss_usdt": 44876.39,
     "total_fees_usdt": 5318.85,
-    "implied_initial_capital": 95543.01,
+    "implied_initial_capital": 95543.07,
     "profit_factor": 0.7,
     "total_settled_count": 100,
     "win_count": 46,
@@ -1186,7 +1186,7 @@
     "ETH/USDT:USDT_LONG": 0,
     "BTC/USDT:USDT_SHORT": 0
   },
-  "total_unrealized_pnl": 159.51,
+  "total_unrealized_pnl": 153.07,
   "total_crypto_roi_pct": 0.19,
   "active_positions": [
     {
@@ -1195,11 +1195,11 @@
       "contracts": 82.0,
       "leverage": "3x",
       "entry_price": 44856.87,
-      "mark_price": 45062.11,
-      "margin_usdt": 12316.98,
-      "notional_usdt": 36900.68,
-      "unrealized_pnl": -168.29,
-      "roi_pct": -1.37,
+      "mark_price": 45060.59,
+      "margin_usdt": 12316.56,
+      "notional_usdt": 36899.43,
+      "unrealized_pnl": -167.05,
+      "roi_pct": -1.36,
       "tp_pct": 3.0,
       "sl_pct": 1.67,
       "tp_trigger_px": 43511.16,
@@ -1214,11 +1214,11 @@
       "contracts": 265.0,
       "leverage": "3x",
       "entry_price": 1389.96,
-      "mark_price": 1402.33,
-      "margin_usdt": 12387.25,
-      "notional_usdt": 37111.21,
-      "unrealized_pnl": 327.8,
-      "roi_pct": 2.65,
+      "mark_price": 1402.04,
+      "margin_usdt": 12384.69,
+      "notional_usdt": 37103.53,
+      "unrealized_pnl": 320.12,
+      "roi_pct": 2.58,
       "tp_pct": 3.0,
       "sl_pct": 1.67,
       "tp_trigger_px": 1431.66,
@@ -1230,28 +1230,28 @@
   ],
   "market_prices": {
     "BTC/USDT:USDT": {
-      "last_price": 45062.18,
-      "change_24h_pct": 0.62,
-      "bar_15m_change_pct": -0.01,
-      "vol_spike_ratio": 0.46,
+      "last_price": 45061.82,
+      "change_24h_pct": 0.64,
+      "bar_15m_change_pct": -0.0,
+      "vol_spike_ratio": 0.51,
       "funding_rate_pct": 0.0069,
-      "open_interest": 2145220210.84,
-      "ma5": 45043.38,
-      "ma10": 45046.75,
-      "ma20": 44945.89,
-      "ma20_1h": 43975.94,
+      "open_interest": 2145221029.55,
+      "ma5": 45043.76,
+      "ma10": 45046.94,
+      "ma20": 44945.99,
+      "ma20_1h": 43975.93,
       "ma60_1h": 44727.48,
       "ma20_dist_pct": 0.26,
       "wick_signal": "BULL_PINBAR_REVERSAL",
-      "rsi_14": 61.1,
-      "bb_upper": 45275.23,
-      "bb_lower": 44616.55,
-      "bb_pos_pct": 67.7,
+      "rsi_14": 61.2,
+      "bb_upper": 45275.46,
+      "bb_lower": 44616.51,
+      "bb_pos_pct": 67.6,
       "bb_width_pct": 1.47,
       "resistance_12h": 45438.28,
       "support_12h": 42400.0,
       "range_pos_pct": 87.6,
-      "upside_room_pct": 0.83,
+      "upside_room_pct": 0.84,
       "downside_room_pct": 5.91,
       "macro_structure_1h": "BULL_MARKET_PULLBACK",
       "market_regime_type": "RANGE_MEAN_REVERSION",
@@ -1261,7 +1261,7 @@
       "bear_reversal_confirmed": true,
       "bull_reversal_confirmed": false,
       "tactical_signal": "SELL",
-      "tactical_desc": "【震盪盤結構轉弱做空】壓力區(BB:67.7%)且確認均線/K線轉弱，向下空間 5.91% > 向上 0.83%！",
+      "tactical_desc": "【震盪盤結構轉弱做空】壓力區(BB:67.6%)且確認均線/K線轉弱，向下空間 5.91% > 向上 0.84%！",
       "trend_1h": "BULLISH",
       "trend": "BULLISH",
       "atr_15m_pct": 0.83,
@@ -1271,29 +1271,29 @@
       "max_safe_leverage": 4
     },
     "ETH/USDT:USDT": {
-      "last_price": 1402.32,
-      "change_24h_pct": -0.25,
-      "bar_15m_change_pct": -0.1,
-      "vol_spike_ratio": 0.14,
+      "last_price": 1402.02,
+      "change_24h_pct": -0.28,
+      "bar_15m_change_pct": -0.12,
+      "vol_spike_ratio": 0.16,
       "funding_rate_pct": 0.0045,
-      "open_interest": 3208080267.82,
-      "ma5": 1400.21,
-      "ma10": 1398.36,
-      "ma20": 1393.84,
-      "ma20_1h": 1361.25,
-      "ma60_1h": 1382.23,
-      "ma20_dist_pct": 0.61,
+      "open_interest": 3208065583.32,
+      "ma5": 1400.17,
+      "ma10": 1398.34,
+      "ma20": 1393.83,
+      "ma20_1h": 1361.24,
+      "ma60_1h": 1382.22,
+      "ma20_dist_pct": 0.59,
       "wick_signal": "BEAR_PINBAR_REVERSAL",
-      "rsi_14": 68.3,
-      "bb_upper": 1406.62,
-      "bb_lower": 1381.06,
-      "bb_pos_pct": 83.2,
+      "rsi_14": 67.9,
+      "bb_upper": 1406.59,
+      "bb_lower": 1381.08,
+      "bb_pos_pct": 82.1,
       "bb_width_pct": 1.83,
       "resistance_12h": 1412.1,
       "support_12h": 1313.2,
-      "range_pos_pct": 90.1,
-      "upside_room_pct": 0.7,
-      "downside_room_pct": 6.36,
+      "range_pos_pct": 89.8,
+      "upside_room_pct": 0.72,
+      "downside_room_pct": 6.34,
       "macro_structure_1h": "BULL_MARKET_PULLBACK",
       "market_regime_type": "RANGE_MEAN_REVERSION",
       "entry_zone_bucket": "HIGH_ZONE",
@@ -1302,7 +1302,7 @@
       "bear_reversal_confirmed": true,
       "bull_reversal_confirmed": false,
       "tactical_signal": "SELL",
-      "tactical_desc": "【震盪盤結構轉弱做空】壓力區(BB:83.2%)且確認均線/K線轉弱，向下空間 6.36% > 向上 0.7%！",
+      "tactical_desc": "【震盪盤結構轉弱做空】壓力區(BB:82.1%)且確認均線/K線轉弱，向下空間 6.34% > 向上 0.72%！",
       "trend_1h": "BULLISH",
       "trend": "BULLISH",
       "atr_15m_pct": 0.54,
@@ -1313,11 +1313,11 @@
     },
     "SOL/USDT:USDT": {
       "last_price": 55.58,
-      "change_24h_pct": -0.23,
+      "change_24h_pct": -0.27,
       "bar_15m_change_pct": -0.14,
-      "vol_spike_ratio": 0.77,
+      "vol_spike_ratio": 0.78,
       "funding_rate_pct": 0.01,
-      "open_interest": 31044836.08,
+      "open_interest": 31044456.18,
       "ma5": 55.58,
       "ma10": 55.53,
       "ma20": 55.32,
@@ -1362,7 +1362,7 @@
     "Robinhood joins crypto firms seeking US national bank charters"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "13:55:56",
+    "updated_at": "13:56:47",
     "confidence": 94,
     "summary": "[高波動新聞警戒(sec)] v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(sec)）。",
     "half_a_orders": [
@@ -1373,7 +1373,7 @@
         "leverage": 4,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【RANGE_MEAN_REVERSION】【震盪盤結構轉弱做空】壓力區(BB:58.6%)且確認均線/K線轉弱，向下空間 5.77% > 向上 0.98%！"
+        "reason": "【RANGE_MEAN_REVERSION】【震盪盤結構轉弱做空】壓力區(BB:67.6%)且確認均線/K線轉弱，向下空間 5.91% > 向上 0.84%！"
       },
       {
         "symbol": "ETH/USDT:USDT",
@@ -1382,7 +1382,7 @@
         "leverage": 4,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【RANGE_MEAN_REVERSION】【震盪盤結構轉弱做空】壓力區(BB:82.1%)且確認均線/K線轉弱，向下空間 6.33% > 向上 0.72%！"
+        "reason": "【RANGE_MEAN_REVERSION】【震盪盤結構轉弱做空】壓力區(BB:83.3%)且確認均線/K線轉弱，向下空間 6.36% > 向上 0.69%！"
       },
       {
         "symbol": "SOL/USDT:USDT",
@@ -1391,7 +1391,7 @@
         "leverage": 4,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【RANGE_MEAN_REVERSION】【震盪盤結構轉弱做空】壓力區(BB:69.8%)且確認均線/K線轉弱，向下空間 4.68% > 向上 0.38%！"
+        "reason": "【RANGE_MEAN_REVERSION】【震盪盤結構轉弱做空】壓力區(BB:73.5%)且確認均線/K線轉弱，向下空間 4.75% > 向上 0.31%！"
       }
     ],
     "half_b_orders": [
@@ -1402,7 +1402,7 @@
         "leverage": 4,
         "tp_pct": 2.48,
         "sl_pct": 1.25,
-        "reason": "【結構確認優選】【震盪盤結構轉弱做空】壓力區(BB:58.6%)且確認均線/K線轉弱，向下空間 5.77% > 向上 0.98%！"
+        "reason": "【結構確認優選】【震盪盤結構轉弱做空】壓力區(BB:67.6%)且確認均線/K線轉弱，向下空間 5.91% > 向上 0.84%！"
       },
       {
         "symbol": "ETH/USDT:USDT",
@@ -1411,7 +1411,7 @@
         "leverage": 4,
         "tp_pct": 2.48,
         "sl_pct": 1.25,
-        "reason": "【結構確認優選】【震盪盤結構轉弱做空】壓力區(BB:82.1%)且確認均線/K線轉弱，向下空間 6.33% > 向上 0.72%！"
+        "reason": "【結構確認優選】【震盪盤結構轉弱做空】壓力區(BB:83.3%)且確認均線/K線轉弱，向下空間 6.36% > 向上 0.69%！"
       },
       {
         "symbol": "SOL/USDT:USDT",
@@ -1420,7 +1420,7 @@
         "leverage": 4,
         "tp_pct": 2.48,
         "sl_pct": 1.25,
-        "reason": "【結構確認優選】【震盪盤結構轉弱做空】壓力區(BB:69.8%)且確認均線/K線轉弱，向下空間 4.68% > 向上 0.38%！"
+        "reason": "【結構確認優選】【震盪盤結構轉弱做空】壓力區(BB:73.5%)且確認均線/K線轉弱，向下空間 4.75% > 向上 0.31%！"
       }
     ]
   },
