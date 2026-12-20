@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-20 11:10:39",
+  "updated_at": "2026-12-20 11:11:29",
   "epoch_cutoff": "2026-11-05 17:01:00",
-  "real_usdt": 85055.24,
-  "free_usdt": 72303.39,
-  "used_usdt": 12751.85,
+  "real_usdt": 85124.52,
+  "free_usdt": 72355.35,
+  "used_usdt": 12769.17,
   "allocations": {
-    "normal_80_usdt": 68044.19,
-    "hedge_10_usdt": 8505.52,
-    "sniper_10_usdt": 8505.52
+    "normal_80_usdt": 68099.62,
+    "hedge_10_usdt": 8512.45,
+    "sniper_10_usdt": 8512.45
   },
   "performance_stats": {
     "epoch_start": "2026-11-05 17:01:16",
@@ -1084,9 +1084,9 @@
         "net_pnl": -302545.34
       },
       "LONG_in_RANGE_MEAN_REVERSION_at_LOW_ZONE": {
-        "wins": 98,
-        "losses": 155,
-        "net_pnl": -81139.46
+        "wins": 100,
+        "losses": 157,
+        "net_pnl": -80526.04
       },
       "LONG_in_RANGE_MEAN_REVERSION_at_HIGH_ZONE": {
         "wins": 75,
@@ -1162,16 +1162,16 @@
         "avg_loss": 0.0
       },
       "ETH/USDT:USDT_LONG": {
-        "wins": 294,
+        "wins": 296,
         "losses": 718,
-        "net_pnl": -382753.7,
+        "net_pnl": -380603.3,
         "avg_win": 0.0,
         "avg_loss": 0.0
       },
       "SOL/USDT:USDT_LONG": {
         "wins": 311,
-        "losses": 690,
-        "net_pnl": -515605.74,
+        "losses": 692,
+        "net_pnl": -517142.72,
         "avg_win": 0.0,
         "avg_loss": 0.0
       },
@@ -1186,7 +1186,7 @@
     "consecutive_losses": {
       "BTC/USDT:USDT": 76,
       "ETH/USDT:USDT": 0,
-      "SOL/USDT:USDT": 18
+      "SOL/USDT:USDT": 20
     },
     "last_exit_info": {
       "BTC/USDT:USDT": {
@@ -1229,8 +1229,8 @@
   "position_stage_map": {
     "SOL/USDT:USDT_LONG": 0
   },
-  "total_unrealized_pnl": -623.52,
-  "total_crypto_roi_pct": -0.73,
+  "total_unrealized_pnl": -554.24,
+  "total_crypto_roi_pct": -0.65,
   "active_positions": [
     {
       "symbol": "SOL/USDT:USDT",
@@ -1238,11 +1238,11 @@
       "contracts": 866.0,
       "leverage": "4x",
       "entry_price": 59.62,
-      "mark_price": 58.9,
-      "margin_usdt": 12751.85,
-      "notional_usdt": 50966.08,
-      "unrealized_pnl": -623.52,
-      "roi_pct": -4.89,
+      "mark_price": 58.98,
+      "margin_usdt": 12769.17,
+      "notional_usdt": 51035.31,
+      "unrealized_pnl": -554.24,
+      "roi_pct": -4.34,
       "tp_pct": 2.25,
       "sl_pct": 1.25,
       "tp_trigger_px": 60.96,
@@ -1254,29 +1254,29 @@
   ],
   "market_prices": {
     "BTC/USDT:USDT": {
-      "last_price": 46238.92,
-      "change_24h_pct": -1.17,
-      "bar_15m_change_pct": -0.88,
-      "vol_spike_ratio": 1.86,
+      "last_price": 46279.7,
+      "change_24h_pct": -1.16,
+      "bar_15m_change_pct": -0.79,
+      "vol_spike_ratio": 1.88,
       "funding_rate_pct": 0.01,
-      "open_interest": 2139953922.86,
-      "ma5": 46616.43,
-      "ma10": 46792.15,
-      "ma20": 46926.55,
-      "ma20_1h": 47013.71,
-      "ma60_1h": 46053.9,
-      "ma20_dist_pct": -1.47,
+      "open_interest": 2139963972.6,
+      "ma5": 46624.59,
+      "ma10": 46796.23,
+      "ma20": 46928.59,
+      "ma20_1h": 47015.75,
+      "ma60_1h": 46054.58,
+      "ma20_dist_pct": -1.38,
       "wick_signal": "BULL_PINBAR_REVERSAL",
-      "rsi_14": 17.2,
-      "bb_upper": 47364.02,
-      "bb_lower": 46489.08,
-      "bb_pos_pct": -28.6,
-      "bb_width_pct": 1.86,
+      "rsi_14": 17.8,
+      "bb_upper": 47353.41,
+      "bb_lower": 46503.76,
+      "bb_pos_pct": -26.4,
+      "bb_width_pct": 1.81,
       "resistance_12h": 47550.0,
       "support_12h": 46100.0,
-      "range_pos_pct": 9.6,
-      "upside_room_pct": 2.84,
-      "downside_room_pct": 0.3,
+      "range_pos_pct": 12.4,
+      "upside_room_pct": 2.74,
+      "downside_room_pct": 0.39,
       "macro_structure_1h": "BULL_MARKET_PULLBACK",
       "market_regime_type": "RANGE_MEAN_REVERSION",
       "entry_zone_bucket": "LOW_ZONE",
@@ -1295,29 +1295,29 @@
       "max_safe_leverage": 4
     },
     "ETH/USDT:USDT": {
-      "last_price": 1535.31,
-      "change_24h_pct": -1.52,
-      "bar_15m_change_pct": -0.91,
-      "vol_spike_ratio": 2.31,
+      "last_price": 1537.57,
+      "change_24h_pct": -1.35,
+      "bar_15m_change_pct": -0.77,
+      "vol_spike_ratio": 2.39,
       "funding_rate_pct": 0.0049,
-      "open_interest": 3214396802.82,
-      "ma5": 1549.36,
-      "ma10": 1556.32,
-      "ma20": 1559.14,
-      "ma20_1h": 1557.62,
-      "ma60_1h": 1509.14,
-      "ma20_dist_pct": -1.53,
+      "open_interest": 3214399392.08,
+      "ma5": 1549.81,
+      "ma10": 1556.55,
+      "ma20": 1559.25,
+      "ma20_1h": 1557.75,
+      "ma60_1h": 1509.18,
+      "ma20_dist_pct": -1.39,
       "wick_signal": "BULL_PINBAR_REVERSAL",
-      "rsi_14": 17.7,
-      "bb_upper": 1573.08,
-      "bb_lower": 1545.2,
-      "bb_pos_pct": -35.5,
-      "bb_width_pct": 1.79,
+      "rsi_14": 18.6,
+      "bb_upper": 1572.44,
+      "bb_lower": 1546.05,
+      "bb_pos_pct": -32.1,
+      "bb_width_pct": 1.69,
       "resistance_12h": 1579.57,
       "support_12h": 1527.5,
-      "range_pos_pct": 15.0,
-      "upside_room_pct": 2.88,
-      "downside_room_pct": 0.51,
+      "range_pos_pct": 19.3,
+      "upside_room_pct": 2.73,
+      "downside_room_pct": 0.65,
       "macro_structure_1h": "BULL_MARKET_PULLBACK",
       "market_regime_type": "TREND_BREAKOUT",
       "entry_zone_bucket": "LOW_ZONE",
@@ -1326,39 +1326,39 @@
       "bear_reversal_confirmed": true,
       "bull_reversal_confirmed": false,
       "tactical_signal": "SELL",
-      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(2.31x, -0.91%)，順勢追擊大波段！",
+      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(2.39x, -0.77%)，順勢追擊大波段！",
       "trend_1h": "BULLISH",
       "trend": "BEARISH",
       "atr_15m_pct": 0.65,
-      "recent_swing_pct": 2.89,
+      "recent_swing_pct": 2.88,
       "anchored_tp_pct": 3.0,
       "anchored_sl_pct": 1.67,
       "max_safe_leverage": 3
     },
     "SOL/USDT:USDT": {
-      "last_price": 58.89,
-      "change_24h_pct": -0.81,
-      "bar_15m_change_pct": -1.08,
-      "vol_spike_ratio": 3.44,
+      "last_price": 58.98,
+      "change_24h_pct": -0.67,
+      "bar_15m_change_pct": -0.91,
+      "vol_spike_ratio": 3.56,
       "funding_rate_pct": 0.01,
-      "open_interest": 31079512.66,
-      "ma5": 59.48,
-      "ma10": 59.79,
+      "open_interest": 31081983.06,
+      "ma5": 59.5,
+      "ma10": 59.8,
       "ma20": 60.0,
       "ma20_1h": 60.04,
       "ma60_1h": 58.15,
-      "ma20_dist_pct": -1.84,
+      "ma20_dist_pct": -1.7,
       "wick_signal": "BEAR_PINBAR_REVERSAL",
-      "rsi_14": 16.6,
-      "bb_upper": 60.7,
-      "bb_lower": 59.29,
-      "bb_pos_pct": -28.4,
-      "bb_width_pct": 2.35,
+      "rsi_14": 17.4,
+      "bb_upper": 60.67,
+      "bb_lower": 59.33,
+      "bb_pos_pct": -26.1,
+      "bb_width_pct": 2.23,
       "resistance_12h": 60.65,
       "support_12h": 58.88,
-      "range_pos_pct": 0.6,
-      "upside_room_pct": 2.99,
-      "downside_room_pct": 0.05,
+      "range_pos_pct": 5.6,
+      "upside_room_pct": 2.83,
+      "downside_room_pct": 0.17,
       "macro_structure_1h": "BULL_MARKET_PULLBACK",
       "market_regime_type": "TREND_BREAKOUT",
       "entry_zone_bucket": "LOW_ZONE",
@@ -1367,11 +1367,11 @@
       "bear_reversal_confirmed": true,
       "bull_reversal_confirmed": false,
       "tactical_signal": "SELL",
-      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(3.44x, -1.08%)，順勢追擊大波段！",
+      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(3.56x, -0.91%)，順勢追擊大波段！",
       "trend_1h": "BULLISH",
       "trend": "BEARISH",
       "atr_15m_pct": 0.48,
-      "recent_swing_pct": 2.62,
+      "recent_swing_pct": 2.61,
       "anchored_tp_pct": 3.0,
       "anchored_sl_pct": 1.67,
       "max_safe_leverage": 3
@@ -1386,7 +1386,7 @@
     "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "11:10:39",
+    "updated_at": "11:11:29",
     "confidence": 94,
     "summary": "[高波動新聞警戒(rally)] v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(rally)）。",
     "half_a_orders": [
@@ -1397,7 +1397,7 @@
         "leverage": 3,
         "tp_pct": 3.0,
         "sl_pct": 1.67,
-        "reason": "【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(2.31x, -0.91%)，順勢追擊大波段！"
+        "reason": "【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(2.39x, -0.77%)，順勢追擊大波段！"
       },
       {
         "symbol": "SOL/USDT:USDT",
@@ -1406,7 +1406,7 @@
         "leverage": 3,
         "tp_pct": 3.0,
         "sl_pct": 1.67,
-        "reason": "【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(3.44x, -1.08%)，順勢追擊大波段！"
+        "reason": "【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(3.56x, -0.91%)，順勢追擊大波段！"
       }
     ],
     "half_b_orders": [
@@ -1417,7 +1417,7 @@
         "leverage": 3,
         "tp_pct": 3.3,
         "sl_pct": 1.67,
-        "reason": "【結構確認優選】【強勢動能突破順勢追擊】量能/連K動能強(2.31x, -0.91%)，順勢追擊大波段！"
+        "reason": "【結構確認優選】【強勢動能突破順勢追擊】量能/連K動能強(2.39x, -0.77%)，順勢追擊大波段！"
       },
       {
         "symbol": "SOL/USDT:USDT",
@@ -1426,7 +1426,7 @@
         "leverage": 3,
         "tp_pct": 3.3,
         "sl_pct": 1.67,
-        "reason": "【結構確認優選】【強勢動能突破順勢追擊】量能/連K動能強(3.44x, -1.08%)，順勢追擊大波段！"
+        "reason": "【結構確認優選】【強勢動能突破順勢追擊】量能/連K動能強(3.56x, -0.91%)，順勢追擊大波段！"
       }
     ]
   },
