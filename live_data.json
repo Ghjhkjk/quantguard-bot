@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-24 06:50:20",
+  "updated_at": "2026-12-24 06:51:10",
   "epoch_cutoff": "2026-11-05 17:01:00",
-  "real_usdt": 83138.18,
-  "free_usdt": 66677.99,
-  "used_usdt": 16460.19,
+  "real_usdt": 83110.06,
+  "free_usdt": 70785.37,
+  "used_usdt": 12324.69,
   "allocations": {
-    "normal_80_usdt": 66510.54,
-    "hedge_10_usdt": 8313.82,
-    "sniper_10_usdt": 8313.82
+    "normal_80_usdt": 66488.05,
+    "hedge_10_usdt": 8311.01,
+    "sniper_10_usdt": 8311.01
   },
   "performance_stats": {
     "epoch_start": "2026-11-05 17:01:16",
     "today_date": "2026-12-24",
-    "today_realized_pnl": 793.45,
+    "today_realized_pnl": 840.78,
     "today_trades_count": 3,
-    "all_time_realized_pnl": -5194.02,
-    "gross_profit_usdt": 34241.81,
+    "all_time_realized_pnl": -5146.7,
+    "gross_profit_usdt": 34289.13,
     "gross_loss_usdt": 39435.83,
-    "total_fees_usdt": 4697.92,
-    "implied_initial_capital": 88131.39,
+    "total_fees_usdt": 4706.17,
+    "implied_initial_capital": 88131.47,
     "profit_factor": 0.87,
     "total_settled_count": 100,
     "win_count": 48,
@@ -27,7 +27,7 @@
     "daily_pnl_history": [
       {
         "date": "2026-12-24",
-        "pnl": 793.45
+        "pnl": 840.77
       },
       {
         "date": "2026-12-23",
@@ -63,7 +63,7 @@
       "ETH/USDT:USDT": {
         "wins": 24,
         "total": 36,
-        "pnl": 7937.77
+        "pnl": 7985.09
       },
       "SOL/USDT:USDT": {
         "wins": 15,
@@ -753,14 +753,14 @@
       "4210038729886806019_1798049794648": "[👑v11.4(RANGE|LOW_ZONE|止損-5.0%ROI)] ✅ [v11.4 BTC聯動與結構核驗通過] 體質:RANGE_MEAN_REVERSION | 位置:LOW_ZONE(BB:12.3%) | 向上:1.54% / 向下:0.82% | 【RANGE_MEAN_REVERSION】【震盪盤結構止跌做多】支撐區(BB:12.3%)且確認站回短均止跌，向上空間 1.54% > 向下 0.82%！",
       "4210038729886806019_1798050657722": "[👑v11.4(RANGE|LOW_ZONE|止損-5.0%ROI)] ✅ [v11.4 BTC聯動與結構核驗通過] 體質:RANGE_MEAN_REVERSION | 位置:LOW_ZONE(BB:12.3%) | 向上:1.54% / 向下:0.82% | 【RANGE_MEAN_REVERSION】【震盪盤結構止跌做多】支撐區(BB:12.3%)且確認站回短均止跌，向上空間 1.54% > 向下 0.82%！",
       "4212579276191051779_1798063449765": "[👑v11.4(TREND|MID_ZONE|止損-5.0%ROI)] ✅ [v11.4 BTC聯動與結構核驗通過] 體質:TREND_BREAKOUT | 位置:MID_ZONE(BB:62.9%) | 向上:3.37% / 向下:1.88% | 【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.01x, +0.02%)，順勢追擊大波段！",
-      "4212579276191051779_1798064930999": "[👑v11.4(TREND|MID_ZONE|止損-5.0%ROI)] ✅ [v11.4 BTC聯動與結構核驗通過] 體質:TREND_BREAKOUT | 位置:MID_ZONE(BB:62.9%) | 向上:3.37% / 向下:1.88% | 【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.01x, +0.02%)，順勢追擊大波段！"
+      "4212579276191051779_1798064930999": "[👑v11.4(TREND|MID_ZONE|止損-5.0%ROI)] ✅ [v11.4 BTC聯動與結構核驗通過] 體質:TREND_BREAKOUT | 位置:MID_ZONE(BB:62.9%) | 向上:3.37% / 向下:1.88% | 【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.01x, +0.02%)，順勢追擊大波段！",
+      "4212579276191051779_1798066250084": "[👑v11.4(TREND|MID_ZONE|止損-5.0%ROI)] ✅ [v11.4 BTC聯動與結構核驗通過] 體質:TREND_BREAKOUT | 位置:MID_ZONE(BB:62.9%) | 向上:3.37% / 向下:1.88% | 【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.01x, +0.02%)，順勢追擊大波段！"
     },
     "processed_pos_keys": [
-      "4169098026973540353_1796753018179",
       "4143118666240241665_1796047067856",
-      "4180297264122179587_1797100176977",
-      "4163846269880119299_1796740861215",
       "4180297264122179587_1797157817589",
+      "4163846269880119299_1796740861215",
+      "4180297264122179587_1797100176977",
       "4195031538058539009_1797552995399",
       "4152210994229817345_1796387060822",
       "4203459056918736897_1797936002520",
@@ -1018,6 +1018,7 @@
       "4172932890093039619_1796892885137",
       "4175555184288215041_1796962345583",
       "4186408081548771328_1797357965116",
+      "4212579276191051779_1798066250084",
       "4137092587142656001_1795849690746",
       "4157404829729828865_1796467001840",
       "4172227774910181377_1796900993013",
@@ -1169,9 +1170,9 @@
         "net_pnl": 323129.4
       },
       "LONG_in_TREND_BREAKOUT_at_MID_ZONE": {
-        "wins": 224,
+        "wins": 225,
         "losses": 151,
-        "net_pnl": 18879.17
+        "net_pnl": 19510.48
       },
       "LONG_in_TREND_BREAKOUT_at_LOW_ZONE": {
         "wins": 633,
@@ -1212,9 +1213,9 @@
         "avg_loss": 0.0
       },
       "ETH/USDT:USDT_LONG": {
-        "wins": 662,
+        "wins": 663,
         "losses": 939,
-        "net_pnl": -253343.99,
+        "net_pnl": -252712.68,
         "avg_win": 0.0,
         "avg_loss": 0.0
       },
@@ -1254,11 +1255,11 @@
         "pnl": 796.4
       },
       "ETH/USDT:USDT": {
-        "timestamp_ms": 1798064930999,
-        "time_str": "2026-12-24 06:28:50",
+        "timestamp_ms": 1798066250084,
+        "time_str": "2026-12-24 06:50:50",
         "side": "LONG",
-        "close_px": 1528.6987462962963,
-        "pnl": 583.99
+        "close_px": 1524.9986,
+        "pnl": 631.31
       }
     },
     "lessons_learned": [
@@ -1276,11 +1277,9 @@
       "🏆【印鈔機型態確認】特徵『SHORT_in_RANGE_MEAN_REVERSION_at_HIGH_ZONE』歷史 399勝86敗 (勝率82.3%，淨賺+$289019.19)，出現時優先出擊！"
     ]
   },
-  "position_stage_map": {
-    "ETH/USDT:USDT_LONG": 1
-  },
-  "total_unrealized_pnl": 200.81,
-  "total_crypto_roi_pct": 0.24,
+  "position_stage_map": {},
+  "total_unrealized_pnl": 125.29,
+  "total_crypto_roi_pct": 0.15,
   "active_positions": [
     {
       "symbol": "BTC/USDT:USDT",
@@ -1288,11 +1287,11 @@
       "contracts": 105.0,
       "leverage": "4x",
       "entry_price": 47070.74,
-      "mark_price": 46960.76,
-      "margin_usdt": 12327.2,
-      "notional_usdt": 49249.63,
-      "unrealized_pnl": 115.48,
-      "roi_pct": 0.94,
+      "mark_price": 46951.42,
+      "margin_usdt": 12324.75,
+      "notional_usdt": 49239.34,
+      "unrealized_pnl": 125.29,
+      "roi_pct": 1.02,
       "tp_pct": 2.25,
       "sl_pct": 1.25,
       "tp_trigger_px": 46011.65,
@@ -1300,61 +1299,42 @@
       "stage": 0.0,
       "stage_badge": "👑 滿+4.5%平半鎖+1.5% / 止損-5.0%",
       "reason": "[👑v11.4(RANGE|HIGH_ZONE|止損-5.0%ROI)] ✅ [v11.4 BTC聯動與結構核驗通過] 體質:RANGE_MEAN_REVERSION | 位置:HIGH_ZONE(BB:82.1%) | 向上:1.05% / 向下:2.3% | 【BTC大盤聯動與結構】BTC 1H 為回檔偏空結構，符合高位空頭印鈔機型態，執行順勢做空。"
-    },
-    {
-      "symbol": "ETH/USDT:USDT",
-      "side": "LONG",
-      "contracts": 109.0,
-      "leverage": "4x",
-      "entry_price": 1508.9,
-      "mark_price": 1516.73,
-      "margin_usdt": 4133.09,
-      "notional_usdt": 16512.52,
-      "unrealized_pnl": 85.33,
-      "roi_pct": 2.06,
-      "tp_pct": 2.25,
-      "sl_pct": 1.25,
-      "tp_trigger_px": 1542.85,
-      "sl_trigger_px": 1514.56,
-      "stage": 1.0,
-      "stage_badge": "💰 已平50%落袋 & 50%尾倉鎖+1.5%ROI",
-      "reason": "[👑v11.4(TREND|MID_ZONE|止損-5.0%ROI)] ✅ [v11.4 BTC聯動與結構核驗通過] 體質:TREND_BREAKOUT | 位置:MID_ZONE(BB:62.9%) | 向上:3.37% / 向下:1.88% | 【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.01x, +0.02%)，順勢追擊大波段！"
     }
   ],
   "market_prices": {
     "BTC/USDT:USDT": {
-      "last_price": 46963.0,
-      "change_24h_pct": -3.5,
-      "bar_15m_change_pct": -0.3,
-      "vol_spike_ratio": 0.03,
+      "last_price": 46948.7,
+      "change_24h_pct": -3.44,
+      "bar_15m_change_pct": -0.33,
+      "vol_spike_ratio": 0.04,
       "funding_rate_pct": 0.01,
-      "open_interest": 2146207896.7,
-      "ma5": 47085.88,
-      "ma10": 47063.23,
-      "ma20": 47036.82,
-      "ma20_1h": 47042.82,
-      "ma60_1h": 46102.9,
-      "ma20_dist_pct": -0.16,
+      "open_interest": 2146200233.39,
+      "ma5": 47083.02,
+      "ma10": 47061.8,
+      "ma20": 47036.11,
+      "ma20_1h": 47042.1,
+      "ma60_1h": 46102.67,
+      "ma20_dist_pct": -0.19,
       "wick_signal": "NONE",
-      "rsi_14": 45.6,
-      "bb_upper": 47275.44,
-      "bb_lower": 46798.2,
-      "bb_pos_pct": 34.5,
-      "bb_width_pct": 1.01,
+      "rsi_14": 45.1,
+      "bb_upper": 47275.69,
+      "bb_lower": 46796.52,
+      "bb_pos_pct": 31.8,
+      "bb_width_pct": 1.02,
       "resistance_12h": 47579.95,
       "support_12h": 45989.09,
-      "range_pos_pct": 61.2,
-      "upside_room_pct": 1.31,
-      "downside_room_pct": 2.07,
+      "range_pos_pct": 60.3,
+      "upside_room_pct": 1.34,
+      "downside_room_pct": 2.04,
       "macro_structure_1h": "BULL_MARKET_PULLBACK",
       "market_regime_type": "TREND_BREAKOUT",
-      "entry_zone_bucket": "MID_ZONE",
+      "entry_zone_bucket": "LOW_ZONE",
       "anti_squeeze_block_short": false,
       "anti_knife_block_long": true,
       "bear_reversal_confirmed": false,
       "bull_reversal_confirmed": false,
       "tactical_signal": "SELL",
-      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(0.03x, -0.30%)，順勢追擊大波段！",
+      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(0.04x, -0.33%)，順勢追擊大波段！",
       "trend_1h": "BULLISH",
       "trend": "BULLISH",
       "atr_15m_pct": 0.64,
@@ -1364,29 +1344,29 @@
       "max_safe_leverage": 4
     },
     "ETH/USDT:USDT": {
-      "last_price": 1516.51,
-      "change_24h_pct": -2.88,
+      "last_price": 1516.44,
+      "change_24h_pct": -2.79,
       "bar_15m_change_pct": -0.3,
-      "vol_spike_ratio": 0.22,
+      "vol_spike_ratio": 0.31,
       "funding_rate_pct": 0.01,
-      "open_interest": 3219200450.51,
-      "ma5": 1523.6,
-      "ma10": 1521.29,
+      "open_interest": 3219088758.52,
+      "ma5": 1523.59,
+      "ma10": 1521.28,
       "ma20": 1517.7,
-      "ma20_1h": 1515.63,
-      "ma60_1h": 1497.45,
+      "ma20_1h": 1515.62,
+      "ma60_1h": 1497.44,
       "ma20_dist_pct": -0.08,
       "wick_signal": "NONE",
       "rsi_14": 52.3,
       "bb_upper": 1528.52,
       "bb_lower": 1506.89,
-      "bb_pos_pct": 44.5,
+      "bb_pos_pct": 44.2,
       "bb_width_pct": 1.43,
       "resistance_12h": 1539.39,
       "support_12h": 1480.33,
-      "range_pos_pct": 61.3,
+      "range_pos_pct": 61.1,
       "upside_room_pct": 1.51,
-      "downside_room_pct": 2.39,
+      "downside_room_pct": 2.38,
       "macro_structure_1h": "TRUE_BULL_TREND",
       "market_regime_type": "TREND_BREAKOUT",
       "entry_zone_bucket": "MID_ZONE",
@@ -1395,7 +1375,7 @@
       "bear_reversal_confirmed": false,
       "bull_reversal_confirmed": false,
       "tactical_signal": "SELL",
-      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(0.22x, -0.30%)，順勢追擊大波段！",
+      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(0.31x, -0.30%)，順勢追擊大波段！",
       "trend_1h": "BULLISH",
       "trend": "BULLISH",
       "atr_15m_pct": 0.6,
@@ -1405,29 +1385,29 @@
       "max_safe_leverage": 4
     },
     "SOL/USDT:USDT": {
-      "last_price": 58.78,
-      "change_24h_pct": -4.55,
-      "bar_15m_change_pct": -0.34,
-      "vol_spike_ratio": 0.29,
+      "last_price": 58.77,
+      "change_24h_pct": -4.49,
+      "bar_15m_change_pct": -0.36,
+      "vol_spike_ratio": 0.4,
       "funding_rate_pct": 0.01,
-      "open_interest": 17219953.13,
+      "open_interest": 17219359.56,
       "ma5": 59.03,
       "ma10": 59.03,
       "ma20": 59.22,
-      "ma20_1h": 58.85,
+      "ma20_1h": 58.84,
       "ma60_1h": 58.25,
-      "ma20_dist_pct": -0.74,
+      "ma20_dist_pct": -0.76,
       "wick_signal": "NONE",
-      "rsi_14": 37.8,
+      "rsi_14": 37.6,
       "bb_upper": 59.78,
-      "bb_lower": 58.66,
-      "bb_pos_pct": 10.7,
-      "bb_width_pct": 1.89,
+      "bb_lower": 58.65,
+      "bb_pos_pct": 10.6,
+      "bb_width_pct": 1.91,
       "resistance_12h": 59.87,
       "support_12h": 57.89,
-      "range_pos_pct": 44.9,
-      "upside_room_pct": 1.85,
-      "downside_room_pct": 1.51,
+      "range_pos_pct": 44.4,
+      "upside_room_pct": 1.87,
+      "downside_room_pct": 1.5,
       "macro_structure_1h": "BULL_MARKET_PULLBACK",
       "market_regime_type": "RANGE_MEAN_REVERSION",
       "entry_zone_bucket": "LOW_ZONE",
@@ -1455,68 +1435,78 @@
     "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "06:50:20",
-    "confidence": 92,
-    "summary": "[高波動新聞警戒(rate)] BTC大盤1H處於回檔結構，嚴守鐵律禁空防軋；ETH多單因逆勢大盤且未確認結構，執行平倉或HOLD，全面務實控管風險。",
+    "updated_at": "06:51:10",
+    "confidence": 94,
+    "summary": "[高波動新聞警戒(rate)] v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(rate)）。",
     "half_a_orders": [
       {
         "symbol": "BTC/USDT:USDT",
-        "action": "HOLD",
+        "action": "SELL",
         "weight": 1.5,
-        "leverage": 3,
+        "leverage": 4,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【BTC大盤聯動】目前1H為BULL_MARKET_PULLBACK，反轉未確認，持有現有空單但嚴格控管槓桿。"
+        "reason": "【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.04x, -0.33%)，順勢追擊大波段！"
       },
       {
         "symbol": "ETH/USDT:USDT",
-        "action": "HOLD",
-        "weight": 1.0,
-        "leverage": 3,
+        "action": "SELL",
+        "weight": 1.5,
+        "leverage": 4,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【聯動總開關防護】BTC偏多回檔，禁止盲目做空，且防軋空機制啟動，現有多單暫時鎖定觀察結構。"
-      },
-      {
-        "symbol": "SOL/USDT:USDT",
-        "action": "HOLD",
-        "weight": 0.0,
-        "leverage": 3,
-        "tp_pct": 2.25,
-        "sl_pct": 1.25,
-        "reason": "【結構尚未確認】缺乏明確MA反轉訊號且受大盤聯動限制，維持空手等待。"
+        "reason": "【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.31x, -0.30%)，順勢追擊大波段！"
       }
     ],
-    "half_b_orders": []
+    "half_b_orders": [
+      {
+        "symbol": "BTC/USDT:USDT",
+        "action": "SELL",
+        "weight": 1.2,
+        "leverage": 4,
+        "tp_pct": 2.48,
+        "sl_pct": 1.25,
+        "reason": "【結構確認優選】【強勢動能突破順勢追擊】量能/連K動能強(0.04x, -0.33%)，順勢追擊大波段！"
+      },
+      {
+        "symbol": "ETH/USDT:USDT",
+        "action": "SELL",
+        "weight": 1.2,
+        "leverage": 4,
+        "tp_pct": 2.48,
+        "sl_pct": 1.25,
+        "reason": "【結構確認優選】【強勢動能突破順勢追擊】量能/連K動能強(0.31x, -0.30%)，順勢追擊大波段！"
+      }
+    ]
   },
   "ai_last_decision": {
-    "action": "今日已實現 $+793.45 | 本期累計 $-5,194.02 (盈虧比 0.87x)",
-    "confidence": 92,
-    "reason": "BTC大盤1H處於回檔結構，嚴守鐵律禁空防軋；ETH多單因逆勢大盤且未確認結構，執行平倉或HOLD，全面務實控管風險。"
+    "action": "今日已實現 $+840.78 | 本期累計 $-5,146.70 (盈虧比 0.87x)",
+    "confidence": 94,
+    "reason": "v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(rate)）。"
   },
   "orders": [
     {
-      "id": "POS-177999",
-      "full_id": "4212579276191051779_1798064930999",
-      "timestamp_ms": 1798064930999,
+      "id": "POS-177908",
+      "full_id": "4212579276191051779_1798066250084",
+      "timestamp_ms": 1798066250084,
       "open_timestamp_ms": 1798047045672,
-      "time": "2026-12-24 06:28:50",
+      "time": "2026-12-24 06:50:50",
       "market": "crypto",
-      "marketBadge": "📦 歷史倉位 (324.0張)",
+      "marketBadge": "📦 歷史倉位 (433.0張)",
       "asset": "ETH/USDT:USDT",
       "direction": "做多倉位結算 (LONG)",
       "leverage": "4.0x 倉位槓桿",
-      "pool": "平倉張數: 324.0 張合約",
-      "entryExit": "開倉均價 $1,508.90 ➔ 平倉均價 $1,528.70",
-      "close_px_num": 1528.6987462962963,
-      "roi": "已實現損益 +$583.99 USDT (+4.78%)",
-      "pnl": "倉位結算收益: +$583.99 USDT",
-      "realized_pnl_num": 583.99,
-      "fee_num": 57.4326,
-      "fee": "倉位累計手續費 57.4326 USDT",
-      "rr": "開倉 $1,508.90 / 平倉 $1,528.70",
+      "pool": "平倉張數: 433.0 張合約",
+      "entryExit": "開倉均價 $1,508.90 ➔ 平倉均價 $1,525.00",
+      "close_px_num": 1524.9986,
+      "roi": "已實現損益 +$631.31 USDT (+3.87%)",
+      "pnl": "倉位結算收益: +$631.31 USDT",
+      "realized_pnl_num": 631.31,
+      "fee_num": 65.6839,
+      "fee": "倉位累計手續費 65.6839 USDT",
+      "rr": "開倉 $1,508.90 / 平倉 $1,525.00",
       "reason": "[👑v11.4(TREND|MID_ZONE|止損-5.0%ROI)] ✅ [v11.4 BTC聯動與結構核驗通過] 體質:TREND_BREAKOUT | 位置:MID_ZONE(BB:62.9%) | 向上:3.37% / 向下:1.88% | 【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(0.01x, +0.02%)，順勢追擊大波段！",
-      "hash": "0x4c7aa9fe00c370a1"
+      "hash": "0x670e86dba073cd18"
     },
     {
       "id": "POS-601972",
