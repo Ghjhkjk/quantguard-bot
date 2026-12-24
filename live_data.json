@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 17:58:50",
+  "updated_at": "2026-12-24 17:59:42",
   "epoch_cutoff": "2026-11-05 17:01:00",
   "real_usdt": 83153.81,
   "free_usdt": 83153.81,
@@ -1286,12 +1286,12 @@
   "active_positions": [],
   "market_prices": {
     "BTC/USDT:USDT": {
-      "last_price": 48215.7,
-      "change_24h_pct": 2.24,
+      "last_price": 48215.6,
+      "change_24h_pct": 2.25,
       "bar_15m_change_pct": 0.03,
-      "vol_spike_ratio": 1.2,
-      "funding_rate_pct": -0.0014,
-      "open_interest": 2145661593.48,
+      "vol_spike_ratio": 1.24,
+      "funding_rate_pct": -0.0015,
+      "open_interest": 2145674176.05,
       "ma5": 48159.35,
       "ma10": 48009.35,
       "ma20": 47827.57,
@@ -1300,7 +1300,7 @@
       "ma20_dist_pct": 0.81,
       "wick_signal": "BULL_PINBAR_REVERSAL",
       "rsi_14": 63.6,
-      "bb_upper": 48359.48,
+      "bb_upper": 48359.47,
       "bb_lower": 47295.67,
       "bb_pos_pct": 86.5,
       "bb_width_pct": 2.22,
@@ -1317,7 +1317,7 @@
       "bear_reversal_confirmed": false,
       "bull_reversal_confirmed": true,
       "tactical_signal": "BUY",
-      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(1.2x, +0.03%)，順勢追擊大波段！",
+      "tactical_desc": "【強勢動能突破順勢追擊】量能/連K動能強(1.24x, +0.03%)，順勢追擊大波段！",
       "trend_1h": "BULLISH",
       "trend": "BULLISH",
       "atr_15m_pct": 0.57,
@@ -1327,29 +1327,29 @@
       "max_safe_leverage": 4
     },
     "ETH/USDT:USDT": {
-      "last_price": 1572.25,
-      "change_24h_pct": 3.44,
-      "bar_15m_change_pct": 0.3,
-      "vol_spike_ratio": 1.0,
-      "funding_rate_pct": -0.0834,
-      "open_interest": 3219181037.69,
-      "ma5": 1569.29,
-      "ma10": 1563.93,
-      "ma20": 1553.57,
-      "ma20_1h": 1527.46,
-      "ma60_1h": 1508.4,
-      "ma20_dist_pct": 1.2,
-      "wick_signal": "BEAR_PINBAR_REVERSAL",
-      "rsi_14": 74.8,
-      "bb_upper": 1577.23,
-      "bb_lower": 1529.9,
-      "bb_pos_pct": 89.5,
-      "bb_width_pct": 3.05,
+      "last_price": 1572.94,
+      "change_24h_pct": 3.51,
+      "bar_15m_change_pct": 0.34,
+      "vol_spike_ratio": 1.09,
+      "funding_rate_pct": -0.0832,
+      "open_interest": 3219175104.29,
+      "ma5": 1569.43,
+      "ma10": 1564.0,
+      "ma20": 1553.6,
+      "ma20_1h": 1527.49,
+      "ma60_1h": 1508.41,
+      "ma20_dist_pct": 1.24,
+      "wick_signal": "NONE",
+      "rsi_14": 75.1,
+      "bb_upper": 1577.38,
+      "bb_lower": 1529.83,
+      "bb_pos_pct": 90.7,
+      "bb_width_pct": 3.06,
       "resistance_12h": 1579.41,
       "support_12h": 1512.54,
-      "range_pos_pct": 89.3,
-      "upside_room_pct": 0.46,
-      "downside_room_pct": 3.8,
+      "range_pos_pct": 90.3,
+      "upside_room_pct": 0.41,
+      "downside_room_pct": 3.84,
       "macro_structure_1h": "TRUE_BULL_TREND",
       "market_regime_type": "RANGE_MEAN_REVERSION",
       "entry_zone_bucket": "HIGH_ZONE",
@@ -1362,18 +1362,18 @@
       "trend_1h": "BULLISH",
       "trend": "BULLISH",
       "atr_15m_pct": 0.58,
-      "recent_swing_pct": 2.61,
+      "recent_swing_pct": 2.6,
       "anchored_tp_pct": 3.0,
       "anchored_sl_pct": 1.67,
       "max_safe_leverage": 3
     },
     "SOL/USDT:USDT": {
       "last_price": 60.43,
-      "change_24h_pct": 2.48,
+      "change_24h_pct": 2.46,
       "bar_15m_change_pct": 0.05,
       "vol_spike_ratio": 0.22,
       "funding_rate_pct": 0.01,
-      "open_interest": 21125690.81,
+      "open_interest": 21125784.48,
       "ma5": 60.36,
       "ma10": 60.16,
       "ma20": 59.86,
@@ -1418,44 +1418,72 @@
     "Over 70% of surveyed Korean banks, brokers eye stablecoin deals"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "17:58:50",
-    "confidence": 92,
-    "summary": "[高波動新聞警戒(plunge)] BTC維持1H強勢多頭結構，但短線處於高檔過熱區與新聞高波動警戒，全面保守觀察，執行嚴格結構確認。",
+    "updated_at": "17:59:42",
+    "confidence": 94,
+    "summary": "[高波動新聞警戒(plunge)] v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(plunge)）。",
     "half_a_orders": [
       {
         "symbol": "BTC/USDT:USDT",
-        "action": "HOLD",
-        "weight": 0.0,
-        "leverage": 3,
+        "action": "BUY",
+        "weight": 1.5,
+        "leverage": 4,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【BTC大盤聯動與高檔警戒】目前位於HIGH_ZONE且高波動新聞警戒中，為防範假突破風險，暫時保持持盈保泰。"
+        "reason": "【TREND_BREAKOUT】【強勢動能突破順勢追擊】量能/連K動能強(1.24x, +0.03%)，順勢追擊大波段！"
       },
       {
         "symbol": "ETH/USDT:USDT",
-        "action": "HOLD",
-        "weight": 0.0,
+        "action": "BUY",
+        "weight": 1.5,
         "leverage": 3,
         "tp_pct": 3.0,
         "sl_pct": 1.67,
-        "reason": "【結構確認與高檔防守】雖BTC偏多，但處於HIGH_ZONE且具備高敗率型態特徵，嚴格等待拉回結構反轉。"
+        "reason": "【RANGE_MEAN_REVERSION】【順勢偏多結構確認】1H偏多且15m結構止跌確認，順勢偏多。"
       },
       {
         "symbol": "SOL/USDT:USDT",
-        "action": "HOLD",
-        "weight": 0.0,
-        "leverage": 3,
+        "action": "BUY",
+        "weight": 1.5,
+        "leverage": 4,
         "tp_pct": 2.25,
         "sl_pct": 1.25,
-        "reason": "【高檔區間與動能評估】短線乖離偏高，無合適安全切入點，維持HOLD以防範追高回檔風險。"
+        "reason": "【RANGE_MEAN_REVERSION】【順勢偏多結構確認】1H偏多且15m結構止跌確認，順勢偏多。"
       }
     ],
-    "half_b_orders": []
+    "half_b_orders": [
+      {
+        "symbol": "BTC/USDT:USDT",
+        "action": "BUY",
+        "weight": 1.2,
+        "leverage": 4,
+        "tp_pct": 2.48,
+        "sl_pct": 1.25,
+        "reason": "【結構確認優選】【強勢動能突破順勢追擊】量能/連K動能強(1.24x, +0.03%)，順勢追擊大波段！"
+      },
+      {
+        "symbol": "ETH/USDT:USDT",
+        "action": "BUY",
+        "weight": 1.2,
+        "leverage": 3,
+        "tp_pct": 3.3,
+        "sl_pct": 1.67,
+        "reason": "【結構確認優選】【順勢偏多結構確認】1H偏多且15m結構止跌確認，順勢偏多。"
+      },
+      {
+        "symbol": "SOL/USDT:USDT",
+        "action": "BUY",
+        "weight": 1.2,
+        "leverage": 4,
+        "tp_pct": 2.48,
+        "sl_pct": 1.25,
+        "reason": "【結構確認優選】【順勢偏多結構確認】1H偏多且15m結構止跌確認，順勢偏多。"
+      }
+    ]
   },
   "ai_last_decision": {
     "action": "今日已實現 $+985.35 | 本期累計 $-3,575.18 (盈虧比 0.91x)",
-    "confidence": 92,
-    "reason": "BTC維持1H強勢多頭結構，但短線處於高檔過熱區與新聞高波動警戒，全面保守觀察，執行嚴格結構確認。"
+    "confidence": 94,
+    "reason": "v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(plunge)）。"
   },
   "orders": [
     {
