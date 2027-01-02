@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 10:22:03",
+  "updated_at": "2027-01-02 10:22:53",
   "epoch_cutoff": "2026-11-05 17:01:00",
   "real_usdt": 70320.39,
   "free_usdt": 70320.39,
@@ -1237,8 +1237,8 @@
       },
       "SHORT_in_TREND_BREAKOUT_at_LOW_ZONE": {
         "wins": 1382,
-        "losses": 1149,
-        "net_pnl": -123291.74
+        "losses": 1153,
+        "net_pnl": -125738.1
       },
       "LONG_in_TREND_BREAKOUT_at_HIGH_ZONE": {
         "wins": 298,
@@ -1256,9 +1256,9 @@
         "net_pnl": 263433.78
       },
       "LONG_in_TREND_BREAKOUT_at_LOW_ZONE": {
-        "wins": 1346,
+        "wins": 1350,
         "losses": 656,
-        "net_pnl": 488159.65
+        "net_pnl": 490067.93
       },
       "SHORT_in_TREND_BREAKOUT_at_MID_ZONE": {
         "wins": 376,
@@ -1287,9 +1287,9 @@
         "avg_loss": 0.0
       },
       "BTC/USDT:USDT_LONG": {
-        "wins": 756,
+        "wins": 760,
         "losses": 500,
-        "net_pnl": 160543.45,
+        "net_pnl": 162451.73,
         "avg_win": 0.0,
         "avg_loss": 0.0
       },
@@ -1309,8 +1309,8 @@
       },
       "SOL/USDT:USDT_SHORT": {
         "wins": 1401,
-        "losses": 1443,
-        "net_pnl": -162183.39,
+        "losses": 1447,
+        "net_pnl": -164629.75,
         "avg_win": 0.0,
         "avg_loss": 0.0
       }
@@ -1318,7 +1318,7 @@
     "consecutive_losses": {
       "BTC/USDT:USDT": 0,
       "ETH/USDT:USDT": 1,
-      "SOL/USDT:USDT": 171
+      "SOL/USDT:USDT": 175
     },
     "last_exit_info": {
       "BTC/USDT:USDT": {
@@ -1364,23 +1364,23 @@
   "active_positions": [],
   "market_prices": {
     "BTC/USDT:USDT": {
-      "last_price": 47296.0,
+      "last_price": 47295.4,
       "change_24h_pct": -4.01,
       "bar_15m_change_pct": 0.17,
       "vol_spike_ratio": 0.01,
-      "funding_rate_pct": -0.1006,
+      "funding_rate_pct": -0.1002,
       "open_interest": 2158145963.15,
-      "ma5": 47205.98,
-      "ma10": 46997.98,
-      "ma20": 47250.76,
-      "ma20_1h": 48666.28,
-      "ma60_1h": 49440.17,
-      "ma20_dist_pct": 0.1,
+      "ma5": 47205.86,
+      "ma10": 46997.92,
+      "ma20": 47250.73,
+      "ma20_1h": 48666.25,
+      "ma60_1h": 49440.16,
+      "ma20_dist_pct": 0.09,
       "wick_signal": "BEAR_PINBAR_REVERSAL",
       "rsi_14": 44.4,
-      "bb_upper": 47938.61,
-      "bb_lower": 46562.91,
-      "bb_pos_pct": 53.3,
+      "bb_upper": 47938.57,
+      "bb_lower": 46562.88,
+      "bb_pos_pct": 53.2,
       "bb_width_pct": 2.91,
       "resistance_12h": 52691.51,
       "support_12h": 46407.28,
@@ -1405,29 +1405,29 @@
       "max_safe_leverage": 4
     },
     "ETH/USDT:USDT": {
-      "last_price": 1549.36,
-      "change_24h_pct": -2.7,
-      "bar_15m_change_pct": 0.12,
-      "vol_spike_ratio": 0.23,
-      "funding_rate_pct": -0.1044,
+      "last_price": 1549.63,
+      "change_24h_pct": -2.66,
+      "bar_15m_change_pct": 0.14,
+      "vol_spike_ratio": 0.25,
+      "funding_rate_pct": -0.1039,
       "open_interest": 3265719898.67,
-      "ma5": 1547.98,
-      "ma10": 1541.43,
-      "ma20": 1550.79,
-      "ma20_1h": 1594.0,
+      "ma5": 1548.04,
+      "ma10": 1541.46,
+      "ma20": 1550.8,
+      "ma20_1h": 1594.01,
       "ma60_1h": 1601.81,
-      "ma20_dist_pct": -0.09,
+      "ma20_dist_pct": -0.08,
       "wick_signal": "BEAR_PINBAR_REVERSAL",
-      "rsi_14": 39.4,
-      "bb_upper": 1576.03,
-      "bb_lower": 1525.55,
-      "bb_pos_pct": 47.2,
-      "bb_width_pct": 3.26,
+      "rsi_14": 39.7,
+      "bb_upper": 1576.04,
+      "bb_lower": 1525.57,
+      "bb_pos_pct": 47.7,
+      "bb_width_pct": 3.25,
       "resistance_12h": 1648.16,
       "support_12h": 1521.0,
-      "range_pos_pct": 22.3,
-      "upside_room_pct": 6.38,
-      "downside_room_pct": 1.83,
+      "range_pos_pct": 22.5,
+      "upside_room_pct": 6.36,
+      "downside_room_pct": 1.85,
       "macro_structure_1h": "TRUE_BEAR_TREND",
       "market_regime_type": "RANGE_MEAN_REVERSION",
       "entry_zone_bucket": "LOW_ZONE",
@@ -1447,7 +1447,7 @@
     },
     "SOL/USDT:USDT": {
       "last_price": 58.14,
-      "change_24h_pct": -2.66,
+      "change_24h_pct": -2.69,
       "bar_15m_change_pct": 0.12,
       "vol_spike_ratio": 0.08,
       "funding_rate_pct": 0.01,
@@ -1496,7 +1496,7 @@
     "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B"
   ],
   "ai_broadcast_signals": {
-    "updated_at": "10:22:03",
+    "updated_at": "10:22:53",
     "confidence": 94,
     "summary": "[高波動新聞警戒(etf,trump,tariff)] v11.4 BTC大盤聯動＋務實落袋(+4.5%平半/+9%總止盈/-5%止損)運行中（高波動新聞警戒(etf,trump,tariff)）。",
     "half_a_orders": [
